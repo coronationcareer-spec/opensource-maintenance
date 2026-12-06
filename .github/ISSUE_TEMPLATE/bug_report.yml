@@ -1,0 +1,27 @@
+name: Bug Report
+description: Report a problem in the repository.
+title: "[Bug]: "
+labels: ["bug"]
+body: 
+  - type: textarea
+    id: description
+    attributes: 
+      label: Bug Description
+      description: Explain the problems.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce 
+      description: List the steps.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes: 
+      label: Expected Behaviour
+    validations:
+      required: true
